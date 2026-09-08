@@ -1,2 +1,21 @@
-Welcome to the tntlauncher-site wiki!
-[Home.md](https://github.com/user-attachments/files/31965905/Home.md)
+# TNTlauncher — Вики
+
+Добро пожаловать в документацию **TNTlauncher** — лёгкого лаунчера для Minecraft с поддержкой модов, входом через Microsoft и Ely.by и гибкой настройкой интерфейса.
+
+## Разделы
+
+- [Установка](Установка) — как скачать и запустить лаунчер
+- [Вход в аккаунт](Вход-в-аккаунт) — авторизация через Microsoft и Ely.by
+- [Моды и сборки](Моды-и-сборки) — поиск, установка и обновление модов
+- [Настройки и темы](Настройки-и-темы) — цветовые палитры, звук, режим производительности
+- [FAQ](FAQ) — частые вопросы и решение ошибок
+
+## Полезные ссылки
+
+- 💬 [Telegram-канал](https://t.me/TNTlauncher) — новости и поддержка
+- 📦 [Скачать последнюю версию](https://github.com/frostyltt6/tntlauncher-site/releases/latest)
+- 🖥 [Исходный код сайта](https://github.com/frostyltt6/tntlauncher-site)
+
+---
+
+> TNTlauncher не связан с Mojang или Microsoft. Это независимый проект.
