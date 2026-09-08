@@ -25,4 +25,4 @@
 В [[Telegram-канале](https://t.me/TNTlauncher)](https://t.me/TNTlauncher) или через [[Issues репозитория](https://github.com/frostyltt6/tntlauncher-site/issues)](https://github.com/frostyltt6/tntlauncher-site/issues).
 
 ---
-См. также: [[Установка](https://claude.ai/chat/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)](Установка) · [[Вход в аккаунт](https://github.com/frostyltt6/tntlauncher-site/wiki/Вход-в-аккаунт)](Вход-в-аккаунт)
+См. также: [[Установка](https://github.com/frostyltt6/tntlauncher-site/wiki/Установка)](Установка) · [[Вход в аккаунт](https://github.com/frostyltt6/tntlauncher-site/wiki/Вход-в-аккаунт)](Вход-в-аккаунт)
